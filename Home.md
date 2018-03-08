@@ -12,7 +12,7 @@ This document provides installation, deployment and usage instructions for the C
 
 # Release History 
 | Version  | Author | Description |
-| ------------- | ------------- | ------------- |
+| ----- | -------------------- | --------- |
 | 1.0  | Julian Award | Initial Version |
 | 1.3.2 | Nevin Kaplan | To support proactive quality - the tool will fail in the event of health factors falling between snapshots|
 |  |  |  |
@@ -32,3 +32,8 @@ This document provides installation, deployment and usage instructions for the C
 1. Click the Upload button
 1. If requested, restart Jenkins
 
+# Usage 
+This plugin is designed to be used as part of the applicaion DevOps process and stops the Jenkins job in the event that specific criteria is NOT met.  It is divided into two parts, REST sevice configuration and criteria selection.  To function properly it must be configured to connect to a CAST Engineering Dashboard (AED), or Analytics Application Dashboard (AAD),  containing the application to be tested. The tool will work equaly well with either dashboard, however it is recomended that it use AED since not all snapshot are pubished to AAD. Once the dashboard url and credentials are entered the Analytics Application Dashboard dropdown will be populated.   If not test your connection and/or credentials. Selecting the Analytics Application Dashboard will Application field.  
+
+The next step is to select the application name
+![](https://github.com/CAST-Extend/com.castsoftware.uc.castSLA/blob/master/img/image2018-3-2_13-44-13.png)
