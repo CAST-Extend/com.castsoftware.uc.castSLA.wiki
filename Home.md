@@ -43,7 +43,7 @@ To function properly it must be configured to connect to a CAST Engineering Dash
 Blocker Metrics are used to prevent the job from completing if there are any **new** violations for specific rules. The user can select a metric from the _Metric List_ then click the _Add Metric_ button to add the id to the Blocker metrics list. The Metric List will only contain items that exist in the latest snapshot.  It is possible to add other metric id's  manually added by adding a new id separated by a semicolon (;). The _Check blocker metrics_ button will show what ids do not exist in the latest snapshot.   
 
 ### Health Factor Conditions
-
+There are eight health factor options use to compare against the latest snapshot. The plugin will stop the job when the condition is false.  The example below will stop the job when Total Quality Score (TQI) falls below 3.0. As with the blockers multiple contitions can be selected by clicking the _Add New Condition_ button.    
 
 ![](https://github.com/CAST-Extend/com.castsoftware.uc.castSLA/blob/master/img/image2018-3-2_13-44-13.png)
 
