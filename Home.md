@@ -17,4 +17,18 @@ This document provides installation, deployment and usage instructions for the C
 | 1.3.2 | Nevin Kaplan | To support proactive quality - the tool will fail in the event of health factors falling between snapshots|
 |  |  |  |
 
+# Use Cases
+* Prevent the continuation of a Jenkins job when CAST Health factors do not meet specific criteria
+* Prevent the continuation of a Jenkins job when user specified CAST finding are created during the most recient snapshot.  
+
+# Compatibility
+* CAST AIP Release: 8.0.x or better
+
+# Installation Instructions
+1. Download the [CastSLA.hpi](https://github.com/CAST-Extend/com.castsoftware.uc.castSLA/blob/master/target/CastSLA.hpi) file. 
+1. Login to Jenkins and go to the Manage Plugin screen (Manage Jenkins → Manager Plugins)
+1. Go to the Advanced tab - Upload Plugin section
+1. Click on the Choose File button and locate the CastSLA.hpi file downloaded in step 1
+1. Click the Upload button
+1. If requested, restart Jenkins
 
