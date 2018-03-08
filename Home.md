@@ -34,9 +34,16 @@ This document provides installation, deployment and usage instructions for the C
 1. If requested, restart Jenkins
 
 # Usage 
-This plugin is designed to be used as part of the application DevOps process and stops the Jenkins job in the event specific criteria is NOT met.  It is divided into two parts, REST service configuration and criteria selection.  To function properly it must be configured to connect to a CAST Engineering Dashboard (AED), or Analytics Application Dashboard (AAD),  containing the application to be tested. The tool works equally well with either dashboard, however it is recommended for use with AED since not all snapshot are punished to AAD. Once the dashboard URL and credentials are entered the Analytics Application Dashboard drop-down is populated and the user can select the dashboard and application to be tested against.   
+This plugin is designed to be used as part of the application DevOps process and stops the Jenkins job in the event specific criteria is NOT met.  It is divided into three sections, REST service configuration, Blocker metrics and Health Factor conditions.  
 
-The criteria section allows specific rules or entire health factors to be tested. The user can select a metric from the _Metric List_ and click the _Add Metric_ button to add the id to the Blocker metrics list.  The user can also manually add the metric id, each separated by a semicolon (;).  The to validate if all metric id's on the list exist in the latest snapshot, click on the _Check blocker metrics_ button.  Please not that it is acceptable to add metrics that do not exist.    
+### REST Service
+To function properly it must be configured to connect to a CAST Engineering Dashboard (AED), or Analytics Application Dashboard (AAD),  containing the application to be tested. The tool works equally well with either dashboard, however it is recommended for use with AED since not all snapshot are punished to AAD. Once the dashboard URL and credentials are entered the Analytics Application Dashboard drop-down is populated and the user can select the dashboard and application to be tested against.   
+
+### Blocker Metrics
+Blocker Metrics are used to prevent the job from completing if there are any **new** violations for specific rules. The user can select a metric from the _Metric List_ then click the _Add Metric_ button to add the id to the Blocker metrics list. The Metric List will only contain items that exist in the latest snapshot.  It is possible to add other metric id's  manually added by adding a new id separated by a semicolon (;). The _Check blocker metrics_ button will show what ids do not exist in the latest snapshot.   
+
+### Health Factor Conditions
+
 
 ![](https://github.com/CAST-Extend/com.castsoftware.uc.castSLA/blob/master/img/image2018-3-2_13-44-13.png)
 
