@@ -13,8 +13,9 @@ This document provides installation, deployment and usage instructions for the C
 # Release History 
 | Version  | Author | Description |
 | ----- | -------------------- | --------- |
-| 1.0.0 | Julian Award | Initial Version |
-| 1.2.0 | Nevin Kaplan | Enable plugin to work with AED |
+| 1.0 | Julian Award | Initial Version |
+| 1.1 | Nevin Kaplan | Enable plugin to work with AED |
+| 1.2 | Nevin Kaplan | Added ability to compare latest snapshot health factor with previous production snapshot values |
 |  |  |  |
 
 # Use Cases
