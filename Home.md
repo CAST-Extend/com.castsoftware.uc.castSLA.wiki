@@ -15,7 +15,6 @@ This document provides installation, deployment and usage instructions for the C
 | ----- | -------------------- | --------- |
 | 1.0.0 | Julian Award | Initial Version |
 | 1.2.0 | Nevin Kaplan | Enable plugin to work with AED |
-| 1.3.2 | Nevin Kaplan | To support proactive quality - the tool will fail in the event of health factors falling between snapshots|
 |  |  |  |
 
 # Use Cases
