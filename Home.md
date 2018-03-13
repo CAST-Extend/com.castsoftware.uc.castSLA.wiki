@@ -1,4 +1,5 @@
 # Overview
+The CastSLA Jenkins plugin will terminate the job in the event that specific criteria is not met.  
 ## Target audience
 This document is to be used by the CAST Delivery Specialist or onsite administrator with a working knowledge of Jenkins. 
 
