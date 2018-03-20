@@ -17,6 +17,7 @@ This document provides installation, deployment and usage instructions for the C
 | 1.0.0 | Julien Godfroid | Initial Version |
 | 1.2.0 | Nevin Kaplan | Enable plugin to work with AED |
 | 1.3.2 | Nevin Kaplan | Added ability to compare latest snapshot health factor with previous production snapshot values |
+| 1.4.0 | Nevin Kaplan | Fix null pointer exception |
 |  |  |  |
 
 # Use Cases
